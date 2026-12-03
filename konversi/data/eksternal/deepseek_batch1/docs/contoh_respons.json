@@ -1,0 +1,33 @@
+{
+  "status": "sukses",
+  "data": {
+    "id_pelanggan": 1001,
+    "nama": "Siti Rahma",
+    "email": "siti.rahma.uji@gmail.com",
+    "nomor_hp": "08125552525",
+    "nik": "3201125500000000",
+    "alamat": "Jl. Contoh No. 10"
+  },
+  "meta": {
+    "request_id": "550e8400-e29b-41d4-a716-446655440001",
+    "waktu": "2024-06-17T10:00:00Z",
+    "versi_api": "v3"
+  }
+}
+```
+
+```json
+{
+  "status": "sukses",
+  "data": {
+    "id_pelanggan": 1002,
+    "nama": "Hendra Gunawan",
+    "email": "hendra.g.uji@outlook.com",
+    "nomor_hp": "+628135552626",
+    "nik": "3201131100000000"
+  },
+  "meta": {
+    "request_id": "a1b2c3d4-0000-0000-0000-000000000000"
+  }
+}
+```

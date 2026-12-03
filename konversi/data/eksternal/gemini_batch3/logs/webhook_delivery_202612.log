@@ -1,0 +1,12 @@
+[2026-12-03 11:12:01] POST /hooks/lead -> 200 OK
+[2026-12-03 11:12:01] payload col_7="tono.hidayat.uji@hotmail.com" ref="8195552099"
+[2026-12-03 11:12:03] verify identity nik=3404076501940000 score=0.98
+
+[2026-12-03 11:12:05] ignore decoy card_mask=4111222233334444
+[2026-12-03 11:12:06] ignore decoy tel_office=02715558899
+[2026-12-03 11:12:07] ignore decoy mailer=no-reply@sistem-internal.org
+
+[2026-12-03 11:12:10] job.queued id=1122334455667788 queue=default
+[2026-12-03 11:12:14] job.done id=1122334455667788 elapsed=312ms
+[2026-12-03 11:12:19] metric x=7500555200 currency=IDR
+

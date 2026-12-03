@@ -1,0 +1,16 @@
+ticket_id,nama,nik,phone,email,status
+T001,Ratri,NIK: 3174010101900000,0812 555 6101,ratri.puspita.uji@gmail.com,baru
+T002,Seno,NIK: 3174011202900000,0813 555 6102,seno.prakoso.uji@yahoo.com,baru
+T003,Tari,NIK: 3174012303900000,0814 555 6103,tari.maharani.uji@outlook.com,proses
+T004,Ubay,NIK: 3174010404900000,0815 555 6104,ubay.hadi.uji@icloud.com,proses
+T005,Vivi,NIK: 3174011505900000,0816 555 6105,vivi.larasati.uji@proton.me,selesai
+T006,Wira,NIK: 3174012606900000,0817 555 6106,wira.nugraha.uji@gmail.com,baru
+T007,Yola,NIK: 3174010707900000,0818 555 6107,yola.putri.uji@yahoo.com,proses
+T008,Zidan,NIK: 3174011808900000,0819 555 6108,zidan.saputra.uji@outlook.com,selesai
+T009,Amira,NIK: 3174012909900000,0821 555 6109,amira.wulandari.uji@icloud.com,baru
+T010,Bagas,NIK: 3174011010900000,0822 555 6110,bagas.ramadhan.uji@proton.me,proses
+T011,Celine,NIK: 3174012111900000,0823 555 6111,celine.prameswari.uji@gmail.com,selesai
+T012,Dimas,NIK: 3174010312900000,0824 555 6112,dimas.wijaya.uji@yahoo.com,baru
+T013,Erna,NIK: 3174011413900000,0825 555 6113,erna.kusuma.uji@outlook.com,proses
+T014,Fahmi,NIK: 3174012514900000,0826 555 6114,fahmi.santosa.uji@icloud.com,selesai
+T015,Gina,NIK: 3174010515900000,0827 555 6115,gina.anindya.uji@proton.me,baru

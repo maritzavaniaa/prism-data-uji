@@ -1,0 +1,23 @@
+# Konfigurasi aplikasi layanan pelanggan
+app:
+  name: layanan-pelanggan
+  version: "2.4.1"
+  port: 8080
+  admin_email: admin.ops.uji@perusahaan-contoh.co.id
+  support_contact: cs.layanan.uji@gmail.com
+  fallback_hp: +62 812 555 7788
+database:
+  host: db.internal.contoh
+  port: 5432
+  name: app_prod
+  user: app_user
+  pool_size: 20
+  timeout_ms: 30000
+feature_flags:
+  new_dashboard: true
+  beta_checkout: false
+  trace_id: 550e8400-e29b-41d4-a716-446655440000
+logging:
+  level: info
+  format: json
+  retain_days: 14

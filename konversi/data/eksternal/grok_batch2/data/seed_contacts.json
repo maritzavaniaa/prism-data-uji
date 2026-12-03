@@ -1,0 +1,47 @@
+{
+  "generated_at": "2024-11-20T10:00:00Z",
+  "count": 8,
+  "contacts": [
+    {
+      "id": "C001",
+      "full_name": "Bambang Sutrisno",
+      "ktp": "3579061505740000",
+      "mobile": "08125552345",
+      "email": "bambang.sutrisno3.uji@gmail.com"
+    },
+    {
+      "id": "C002",
+      "full_name": "Sari Indah",
+      "ktp": "1472064509980000",
+      "mobile": "0812-555-9012",
+      "email": "sari.indah3.uji@yahoo.com"
+    },
+    {
+      "id": "C003",
+      "full_name": "Rudi Hartono",
+      "ktp": "5172062504870000",
+      "mobile": "0813 555 4567",
+      "email": "rudi.hartono3.uji@outlook.com"
+    },
+    {
+      "id": "C004",
+      "full_name": "Nina Wulandari",
+      "ktp": "1272066509970000",
+      "mobile": "+628145557890",
+      "email": "nina.wulandari3.uji@gmail.com"
+    },
+    {
+      "id": "C005",
+      "full_name": "Budi Santoso",
+      "ktp": "3171072509940000",
+      "mobile": "628155551234",
+      "email": "budi.santoso3.uji@icloud.com"
+    }
+  ],
+  "decoy": {
+    "serial": "SN-9876543210123456",
+    "internal_id": "INT-2024-00000001",
+    "fax": "0215559876",
+    "docs_email": "example@domain.com"
+  }
+}

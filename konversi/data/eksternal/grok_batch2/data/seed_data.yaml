@@ -1,0 +1,31 @@
+# Seed untuk development environment
+seed:
+  customers:
+    - name: Lina Sari
+      nik: "1671154509970000"
+      phone: "08125557890"
+      email: "lina.sari6.uji@gmail.com"
+    - name: Hendra Kusuma
+      nik: "3276151505860000"
+      phone: "0812-555-3456"
+      email: "hendra.kusuma6.uji@yahoo.com"
+    - name: Rina Marlina
+      nik: "5171152504980000"
+      phone: "0813 555 6789"
+      email: "rina.marlina10.uji@outlook.com"
+    - name: Agus Salim
+      nik: "3171152509930000"
+      phone: "+628145551234"
+      email: "agus.salim7.uji@gmail.com"
+    - name: Fitriani Dewi
+      nik: "3275156508960000"
+      phone: "628155556789"
+      email: "fitriani.dewi7.uji@icloud.com"
+
+  decoys:
+    - type: serial
+      value: "SN-DEV-2024-00000002"
+    - type: fax
+      value: "0215556543"
+    - type: docs
+      value: "demo@example.net"

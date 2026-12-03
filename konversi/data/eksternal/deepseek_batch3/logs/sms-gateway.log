@@ -1,0 +1,13 @@
+2026-12-03 16:00:01 INFO  sms keluar ke 08125558383 status=terkirim
+2026-12-03 16:00:02 INFO  sms keluar ke +62 813 555 8484 status=terkirim
+2026-12-03 16:00:03 INFO  sms keluar ke 628125558585 status=gagal
+2026-12-03 16:00:04 WARN  retry 628125558585
+2026-12-03 16:00:05 INFO  retry berhasil
+2026-12-03 16:05:00 INFO  sms masuk dari 0813 555 8686 isi=DAFTAR
+2026-12-03 16:05:01 INFO  balas ke 0813 555 8686
+2026-12-03 16:10:00 INFO  sms keluar ke 08125558888 status=terkirim
+2026-12-03 16:15:00 INFO  gateway sehat
+2026-12-03 16:20:00 INFO  antrian sms 0
+2026-12-03 16:25:00 INFO  sms keluar ke 628135558989 status=terkirim
+2026-12-03 16:30:00 INFO  laporan harian terkirim ke admin.ops.uji@gmail.com
+2026-12-03 16:30:01 INFO  laporan harian terkirim ke support.tim.uji@yahoo.com

@@ -1,0 +1,12 @@
+Catatan percakapan CS untuk pelatihan model klasifikasi (data tiruan).
+
+CS: Halo kak, boleh konfirmasi data buat update akunnya?
+User: Iya min, NIK sy 3201021905940000, trus wa aku di 0811 555 9012.
+CS: Baik kak, email aktifnya yg mana ya?
+
+User: Pake fajar.hidayat.uji@gmail.com aja min, soalnya email kantor lg bermasalah.
+CS: Oke sip, btw no ordernya ORD9988776655443322 ya kak?
+User: Betul, totalnya 249000 aja.
+
+CS: Makasih kak, ditunggu ya.
+

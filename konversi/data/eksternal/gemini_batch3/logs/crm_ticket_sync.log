@@ -1,0 +1,12 @@
+2026-12-03 13:01:00 INFO sync.start source=zendesk_chat batch=44
+2026-12-03 13:01:02 INFO contact.upsert email=nina.rahmawati.uji@icloud.com phone=0815-555-8800
+
+2026-12-03 13:01:04 DEBUG field_map col_7="3273056112930000"
+2026-2026-12-03 13:01:05 WARN field_map skipped_decoy=6655443322110099
+
+2026-2026-12-03 13:01:08 INFO note.added text="Pelanggan minta dihubungi ke 62 813 555 2244"
+2026-2026-12-03 13:01:10 INFO note.added text="Email alternatif nina.alt.uji@gmail.com"
+
+2026-2026-12-03 13:01:12 WARN mail.bounce addr=billing@pt-contoh-sejahtera.com reason=mailbox_full
+2026-2026-12-03 13:01:15 INFO sync.done duration=5s
+

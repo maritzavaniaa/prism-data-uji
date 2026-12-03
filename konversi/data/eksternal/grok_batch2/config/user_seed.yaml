@@ -1,0 +1,39 @@
+# Seed data untuk environment staging
+users:
+  - id: 101
+    name: Agus Salim
+    identity: "3171042509880000"
+    phone: "08125557890"
+    email: "agus.salim2.uji@gmail.com"
+    role: admin
+  - id: 102
+    name: Fitriani Dewi
+    identity: "3275046508910000"
+    phone: "0812-555-1234"
+    email: "fitriani.dewi2.uji@yahoo.com"
+    role: user
+  - id: 103
+    name: Bambang Sutrisno
+    identity: "3579041505730000"
+    phone: "+628135556789"
+    email: "bambang.sutrisno2.uji@outlook.com"
+    role: user
+  - id: 104
+    name: Sari Indah
+    identity: "1472044509960000"
+    phone: "0815 555 9012"
+    email: "sari.indah2.uji@gmail.com"
+    role: user
+  - id: 105
+    name: Rudi Hartono
+    identity: "5172042504860000"
+    phone: "628155559012"
+    email: "rudi.hartono2.uji@icloud.com"
+    role: moderator
+
+# Pengecoh internal
+system:
+  session_id: "sess_9f86d081884c7d659a2feaa0"
+  api_key_ref: "ak_live_51Hb2Y2eZvKYlo2C0a1b2c3d"
+  internal_phone: "0215551234"
+  support_email: "noreply@perusahaan.internal"

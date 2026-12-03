@@ -1,0 +1,9 @@
+2026-12-03T13:58:00Z INFO session.open channel=chat id=c_771
+2026-12-03T13:58:03Z INFO customer.info email=putri.ayu.uji@outlook.com nik=3171015807960000
+2026-12-03T13:58:05Z INFO customer.info phone=62 878 555 6420
+
+2026-12-03T13:58:08Z DEBUG doc_ref addr=help@contoh-docs.org
+2026-12-03T13:58:10Z DEBUG order_ref id=6011778899001122
+
+2026-12-03T13:58:12Z INFO session.close channel=chat id=c_771
+

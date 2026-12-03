@@ -1,0 +1,15 @@
+[database]
+driver = "postgres"
+host = "db.internal"
+port = 5432
+name = "service_staging"
+ssl = true
+pool_min = 2
+pool_max = 12
+timeout = 30
+retry = 2
+owner = "dev_team"
+contact = "raka.wijaya.uji@outlook.com"
+account_ref = "4826193741052863"
+schema = "public"
+migration = "auto"

@@ -1,0 +1,12 @@
+[12:30:04] @warga_solo: min, alamat cabang mana ya?
+[12:30:22] @cs_bima: Cabang terdekat ada di pusat kota kak.
+[12:30:45] @warga_solo: sy mau daftar ulang, nik sy 3372011102910000
+
+[12:31:10] @cs_bima: Boleh info nomor hp dan email pribadinya kak?
+[12:31:35] @warga_solo: hp 0852 555 4190, email yusuf.ramadhan.uji@outlook.com
+[12:31:50] @warga_solo: kode voucher VOUCH5552026 gbs dipake tuh
+
+[12:32:12] @cs_bima: Coba refresh aplikasinya kak, hash sesi 0a1b2c3d4e5f6789 sudah diperbarui.
+[12:32:40] @warga_solo: okee min, ntr sy kabarin lg ya
+[12:33:01] @cs_bima: Siap kak, terima kasih sudah menghubungi kami.
+

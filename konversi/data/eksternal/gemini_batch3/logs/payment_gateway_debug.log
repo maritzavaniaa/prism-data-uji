@@ -1,0 +1,11 @@
+2026-12-03T12:05:10.001Z [DEBUG] trx.init amount_idr=125000 customer_ref=cust_901
+2026-12-03T12:05:10.045Z [TRACE] payer.nik=5171021907870000 payer.hp=+628125557654
+2026-2026-12-03T12:05:10.120Z [TRACE] payer.email=agus.setiawan.uji@gmail.com
+
+2026-12-03T12:05:11.000Z [WARN] va.mismatch candidate=7001992837465510
+2026-2026-12-03T12:05:11.210Z [INFO] settlement.batch ts=1796289911210444
+
+[2026-12-03T12:05:12.500Z [DEBUG] raw_blob="data=nik:3171015204960000;hp:08785553321"
+2026-2026-12-03T12:05:14.111Z [ERROR] webhook.retry target=admin@universitas-contoh.ac.id code=502
+2026-2026-12-03T12:05:15.800Z [INFO] trx.complete status=settled ref=x
+

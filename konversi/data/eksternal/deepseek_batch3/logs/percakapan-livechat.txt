@@ -1,0 +1,16 @@
+[11:00] visitor: hi, saya mau tanya produk
+[11:01] agent: halo, silakan kak
+[11:02] visitor: apakah bisa kirim ke luar kota?
+[11:03] agent: bisa kak
+[11:04] visitor: oke. email saya hendra.g.uji@gmail.com
+[11:05] agent: baik, kami kirim konfirmasi ke email ya
+[11:06] visitor: hp saya 0813 555 7373
+[11:07] agent: siap kak
+[11:08] visitor: NIK saya 3201391100000000 kalau perlu
+[11:09] agent: terima kasih kak
+[11:10] visitor: kira-kira berapa lama?
+[11:11] agent: 2-3 hari kak
+[11:12] visitor: oke makasih
+[11:13] agent: sama-sama kak
+[11:14] visitor: email alternatif saya fajar.n.uji@proton.me
+[11:15] agent: noted kak

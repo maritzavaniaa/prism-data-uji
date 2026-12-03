@@ -1,0 +1,15 @@
+2026-12-03 15:00:01 INFO  order dibuat id=ORD-2026-001000
+2026-12-03 15:00:02 INFO  pelanggan rina.kusuma.uji@gmail.com
+2026-12-03 15:00:03 INFO  hp 08125558080
+2026-12-03 15:00:04 INFO  total=150000
+2026-12-03 15:00:05 INFO  pembayaran pending
+2026-12-03 15:05:00 INFO  pembayaran sukses
+2026-12-03 15:05:01 INFO  order selesai
+2026-12-03 15:10:00 INFO  order dibuat id=ORD-2026-001001
+2026-12-03 15:10:01 INFO  pelanggan dodi.pratama.uji@yahoo.com
+2026-12-03 15:10:02 INFO  hp 628135558181
+2026-12-03 15:10:03 INFO  total=250000
+2026-12-03 15:10:04 INFO  pembayaran sukses
+2026-12-03 15:15:00 INFO  refund diminta order=ORD-2026-001001
+2026-12-03 15:15:01 INFO  kontak 0813 555 8282
+2026-12-03 15:20:00 INFO  refund selesai

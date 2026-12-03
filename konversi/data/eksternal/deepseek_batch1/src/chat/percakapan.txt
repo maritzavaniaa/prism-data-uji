@@ -1,0 +1,15 @@
+[10:00] pelanggan: halo, saya mau tanya status pesanan
+[10:01] agen: halo kak, boleh share nomor pesanan?
+[10:02] pelanggan: pesanan saya ORD-2024-000777
+[10:03] agen: baik, saya cek dulu ya
+[10:05] agen: pesanan sudah dikirim kak
+[10:06] pelanggan: makasih. kalau ada kendala saya hubungi ke mana?
+[10:07] agen: bisa ke cs.layanan.uji@gmail.com atau 08125554646
+[10:08] pelanggan: oke, email pribadi saya nanda.p.uji@yahoo.com ya
+[10:09] agen: siap kak, sudah kami catat
+[10:10] pelanggan: nomor hp saya +628135554747
+[10:11] agen: terima kasih, pesanan diteruskan
+[10:12] pelanggan: NIK saya 3201270000000000 kalau perlu verifikasi
+[10:13] agen: baik kak, data sudah kami terima
+[10:14] pelanggan: oh iya, nomor tiket komplain saya TCK-2024-778899
+[10:15] agen: terima kasih atas informasinya

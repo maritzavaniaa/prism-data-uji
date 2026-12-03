@@ -1,0 +1,12 @@
+2024-06-17 08:00:01 INFO  server mulai pada port 8080
+2024-06-17 08:01:12 INFO  koneksi db berhasil
+2024-06-17 08:05:33 INFO  permintaan POST /daftar dari 10.0.0.5
+2024-06-17 08:05:33 INFO  data diterima: email=agus.salim.uji@gmail.com hp=08125553737
+2024-06-17 08:06:02 WARN  validasi nik gagal untuk 3201240000000000
+2024-06-17 08:07:45 INFO  pelanggan baru dibuat id=3001
+2024-06-17 08:10:11 INFO  permintaan GET /pelanggan/3001
+2024-06-17 08:15:00 INFO  heartbeat ok
+2024-06-17 08:20:20 ERROR gagal kirim email ke dewi.lestari.uji@yahoo.com
+2024-06-17 08:20:21 INFO  mencoba ulang, kontak darurat 0813 555 3838
+2024-06-17 08:25:00 INFO  trace 550e8400-e29b-41d4-a716-446655440002 selesai
+2024-06-17 08:30:00 INFO  request_id=abc123def456 selesai

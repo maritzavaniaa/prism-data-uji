@@ -1,0 +1,16 @@
+[10:00] +62 812 555 6868: halo admin, mau daftar
+[10:01] admin: halo kak, silakan isi form
+[10:02] +62 812 555 6868: email saya mega.w.uji@gmail.com
+[10:03] admin: baik kak
+[10:04] +62 812 555 6868: hp saya 08125556969
+[10:05] admin: sudah kami catat
+[10:06] +62 812 555 6868: NIK 3201355500000000
+[10:07] admin: terima kasih kak
+[10:08] +62 812 555 6868: kapan aktifnya?
+[10:09] admin: 1x24 jam kak
+[10:10] +62 812 555 6868: oke makasih
+[10:11] admin: sama-sama
+[10:12] +62 812 555 6868: kalau ada kendala hubungi nomor ini ya
+[10:13] admin: siap kak
+[10:14] +62 812 555 6868: email cadangan saya oscar.p.uji@outlook.com
+[10:15] admin: noted kak

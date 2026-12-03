@@ -1,0 +1,16 @@
+account_id,username,email,created_at,active
+1001,alfa,alfa@service.example,2026-01-01,true
+1002,beta,beta@service.example,2026-01-02,true
+1003,gamma,gamma@service.example,2026-01-03,true
+1004,delta,delta@service.example,2026-01-04,true
+1005,epsilon,epsilon@service.example,2026-01-05,true
+1006,zeta,zeta@service.example,2026-01-06,true
+1007,eta,eta@service.example,2026-01-07,true
+1008,theta,theta@service.example,2026-01-08,true
+1009,iota,iota@service.example,2026-01-09,true
+1010,kappa,kappa@service.example,2026-01-10,true
+1011,lambda,lambda@service.example,2026-01-11,true
+1012,mu,mu@service.example,2026-01-12,true
+1013,nu,nu@service.example,2026-01-13,true
+1014,xi,xi@service.example,2026-01-14,true
+1015,omicron,omicron@service.example,2026-01-15,true

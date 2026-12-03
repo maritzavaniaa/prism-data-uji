@@ -1,0 +1,29 @@
+# Fixture untuk unit test
+fixtures:
+  valid_users:
+    - name: Fitriani Dewi
+      nik: "3275096508930000"
+      hp: "08125556789"
+      email: "fitriani.dewi4.uji@gmail.com"
+    - name: Bambang Sutrisno
+      nik: "3579091505750000"
+      hp: "0812-555-1234"
+      email: "bambang.sutrisno4.uji@yahoo.com"
+    - name: Sari Indah
+      nik: "1472094509900000"
+      hp: "0813 555 4567"
+      email: "sari.indah4.uji@outlook.com"
+    - name: Rudi Hartono
+      nik: "5172092504880000"
+      hp: "+628145559012"
+      email: "rudi.hartono4.uji@gmail.com"
+    - name: Nina Wulandari
+      nik: "1272096509990000"
+      hp: "628155551234"
+      email: "nina.wulandari4.uji@icloud.com"
+
+  decoys:
+    card: "6011000990139424"
+    internal_phone: "0215554321"
+    docs: "user@example.com"
+    serial: "DEV-2024-00000001"

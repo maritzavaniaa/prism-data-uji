@@ -1,0 +1,18 @@
+[17:00] agen: selamat sore, ada yang bisa dibantu?
+[17:01] pelanggan: sore, saya mau komplain pesanan
+[17:02] agen: boleh nomor pesanan kak?
+[17:03] pelanggan: ORD-2026-001002
+[17:04] agen: baik, saya cek
+[17:05] agen: pesanan masih diproses kak
+[17:06] pelanggan: sudah 3 hari lho
+[17:07] agen: mohon maaf, akan kami eskalasi
+[17:08] pelanggan: email saya maya.sari.uji@gmail.com
+[17:09] agen: siap kak
+[17:10] pelanggan: hp saya 08125559090
+[17:11] agen: terima kasih
+[17:12] pelanggan: NIK 3201414400000000
+[17:13] agen: data sudah kami catat
+[17:14] pelanggan: tolong dikabari ya
+[17:15] agen: pasti kak
+[17:16] pelanggan: nomor tiket TCK-2026-889900
+[17:17] agen: baik kak

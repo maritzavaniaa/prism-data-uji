@@ -1,0 +1,16 @@
+[09:00] pelanggan: pagi, mau tanya pesanan saya
+[09:01] agen: pagi kak, boleh nomor pesanan?
+[09:02] pelanggan: ORD-2026-000888
+[09:03] agen: sebentar saya cek
+[09:05] agen: pesanan sudah dikirim kak
+[09:06] pelanggan: makasih. kalau ada masalah hubungi mana?
+[09:07] agen: bisa ke cs.layanan.uji@gmail.com atau 08125556666
+[09:08] pelanggan: email pribadi saya nanda.p.uji@yahoo.com
+[09:09] agen: siap kak, sudah dicatat
+[09:10] pelanggan: hp saya +628135556767
+[09:11] agen: terima kasih
+[09:12] pelanggan: NIK saya 3201340000000000 buat verifikasi
+[09:13] agen: baik kak, data diterima
+[09:14] pelanggan: nomor tiket komplain TCK-2026-778899
+[09:15] agen: terima kasih atas informasinya kak
+[09:16] pelanggan: oke, ditunggu ya

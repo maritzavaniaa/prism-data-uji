@@ -1,0 +1,10 @@
+13:50:00.100 INFO gateway.connect client=web_widget
+13:50:01.250 INFO user.identify email=maya.anggraini.uji@gmail.com hp=08215551984
+13:50:02.400 DEBUG payload_raw="nik=3404076101980000"
+
+13:50:04.010 INFO telemetry.event ts=1796296204010777
+13:50:05.120 INFO telemetry.event build=40205559911
+13:50:06.300 WARN mail.skip addr=cs@toko-contoh.co.id
+
+13:50:08.500 INFO gateway.disconnect reason=idle ref=data
+

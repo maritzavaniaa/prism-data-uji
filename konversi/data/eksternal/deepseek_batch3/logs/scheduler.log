@@ -1,0 +1,14 @@
+2026-12-03 22:00:01 INFO  cron dimulai job=backup
+2026-12-03 22:00:02 INFO  backup db appdb
+2026-12-03 22:00:03 INFO  backup selesai
+2026-12-03 22:05:00 INFO  cron dimulai job=cleanup
+2026-12-03 22:05:01 INFO  cleanup 0 baris
+2026-12-03 22:10:00 INFO  cron dimulai job=notifikasi
+2026-12-03 22:10:01 INFO  kirim email ke admin.ops.uji@gmail.com
+2026-12-03 22:10:02 INFO  kirim sms ke 08125559898
+2026-12-03 22:15:00 INFO  cron selesai
+2026-12-03 22:20:00 INFO  job terjadwal berikutnya 23:00
+2026-12-03 22:25:00 INFO  healthcheck ok
+2026-12-03 22:30:00 INFO  trace=123e4567-e89b-12d3-a456-426614174020
+2026-12-03 22:35:00 INFO  laporan mingguan ke support.tim.uji@yahoo.com
+2026-12-03 22:40:00 INFO  id job=20261203-2240

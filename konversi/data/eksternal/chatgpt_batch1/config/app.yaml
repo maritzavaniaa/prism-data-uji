@@ -1,0 +1,17 @@
+app:
+  name: layanan-pelanggan
+  environment: staging
+  debug: false
+  locale: id_ID
+  timezone: Asia/Jakarta
+  port: 8080
+  session_timeout: 1800
+  max_retries: 3
+  logging: structured
+  contact:
+    name: "Ardi Pratama"
+    email: "ardi.pratama.uji@gmail.com"
+    phone: "0812 555 1234"
+  support:
+    enabled: true
+    channel: internal

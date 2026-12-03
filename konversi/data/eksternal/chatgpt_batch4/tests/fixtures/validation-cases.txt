@@ -1,0 +1,32 @@
+# Kasus validasi input
+case: valid-name
+input: "Dewi Anggraini"
+expected: accepted
+
+case: valid-contact
+input: "HP 0818 555 0014"
+expected: accepted
+
+case: valid-identity
+input: "NIK 3171131414900000"
+expected: accepted
+
+case: valid-email
+input: "Email dewi.anggraini.uji@gmail.com"
+expected: accepted
+
+case: empty-contact
+input: ""
+expected: empty
+
+case: whitespace
+input: "   "
+expected: empty
+
+case: unknown-field
+input: "custom"
+expected: preserved
+
+case: unicode
+input: "contoh teks"
+expected: accepted

@@ -1,0 +1,16 @@
+uid,display_name,email,role,active
+U001,admin,admin@corp.example,admin,true
+U002,operator,operator@corp.example,operator,true
+U003,helpdesk,helpdesk@corp.example,support,true
+U004,system,noreply@corp.example,system,true
+U005,reporter,reporter@corp.example,viewer,true
+U006,monitor,monitor@corp.example,service,true
+U007,build,build@corp.example,service,true
+U008,qa,qa@corp.example,tester,true
+U009,backup,backup@corp.example,service,true
+U010,alert,alert@corp.example,service,true
+U011,reader,reader@corp.example,viewer,true
+U012,writer,writer@corp.example,editor,true
+U013,owner,owner@corp.example,admin,true
+U014,bot,bot@corp.example,system,true
+U015,guest,guest@corp.example,viewer,false

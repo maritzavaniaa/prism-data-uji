@@ -1,0 +1,15 @@
+# Berkas konfigurasi contoh untuk pengujian parser TOML
+
+[pengaturan]
+lingkungan = "testing"
+timeout_detik = 30
+id_batch = "BATCH-2026-000199"
+
+[uji_positif]
+nik_utama = "5271012909860000"
+hp_utama = "0813-555-8890"
+email_utama = "lukman.hakim.uji@outlook.com"
+
+[uji_negatif]
+email_kantor = "admin@perusahaan-uji.id"
+

@@ -1,0 +1,22 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+timeout = "30s"
+
+[database]
+host = "db.internal.contoh"
+port = 5432
+user = "appuser"
+password = "contoh_rahasia"
+name = "appdb"
+max_connections = 25
+
+[notifikasi]
+email_pengirim = "noreply@contoh.internal"
+email_ops = "admin.ops.uji@gmail.com"
+admin_hp = "+62 813 555 3939"
+fallback_hp = "08125554040"
+
+[versi]
+aplikasi = "2.4.1"
+build = 20240617

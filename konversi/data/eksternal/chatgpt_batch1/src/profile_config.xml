@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <application name="customer-portal">
+    <environment>staging</environment>
+    <port>8080</port>
+    <locale>id_ID</locale>
+  </application>
+  <contact>
+    <name>Intan Maharani</name>
+    <email>intan.maharani.uji@yahoo.com</email>
+    <phone>0812 555 3019</phone>
+  </contact>
+  <logging>
+    <level>INFO</level>
+    <enabled>true</enabled>
+  </logging>
+  <limits>
+    <retries>3</retries>
+    <timeout>30</timeout>
+  </limits>
+</configuration>

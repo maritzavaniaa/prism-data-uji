@@ -1,0 +1,48 @@
+{
+  "report_date": "2024-11-25",
+  "total_records": 6,
+  "records": [
+    {
+      "name": "Fitriani Dewi",
+      "identity": "3275116508940000",
+      "contact": "08125551234",
+      "mail": "fitriani.dewi5.uji@gmail.com"
+    },
+    {
+      "name": "Bambang Sutrisno",
+      "identity": "3579111505760000",
+      "contact": "0812-555-6789",
+      "mail": "bambang.sutrisno5.uji@yahoo.com"
+    },
+    {
+      "name": "Sari Indah",
+      "identity": "1472114509920000",
+      "contact": "0813 555 9012",
+      "mail": "sari.indah5.uji@outlook.com"
+    },
+    {
+      "name": "Rudi Hartono",
+      "identity": "5172112504890000",
+      "contact": "+628145553456",
+      "mail": "rudi.hartono5.uji@gmail.com"
+    },
+    {
+      "name": "Nina Wulandari",
+      "identity": "1272116510010000",
+      "contact": "628155557890",
+      "mail": "nina.wulandari5.uji@icloud.com"
+    },
+    {
+      "name": "Budi Santoso",
+      "identity": "3171122509970000",
+      "contact": "0812.555.1234",
+      "mail": "budi.santoso6.uji@proton.me"
+    }
+  ],
+  "metadata": {
+    "batch_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "export_ref": "EXP-SUM-20241125000001",
+    "dummy_phone": "v2.5.55",
+    "dummy_mail": "test@example.org"
+  }
+}

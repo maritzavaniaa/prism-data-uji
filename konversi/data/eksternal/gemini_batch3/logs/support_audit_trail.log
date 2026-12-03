@@ -1,0 +1,9 @@
+2026-12-03 13:40:00 [AUDIT] actor=agent_09 action=view_pii target_nik=3372014409950000
+2026-12-03 13:40:01 [AUDIT] contact_channel phone=+628135558877 email=lia.melati.uji@proton.me
+
+2026-12-03 13:40:03 [AUDIT] non_pii_ref uuid=2233445566778899
+2026-12-03 13:40:05 [AUDIT] non_pii_ref sys_mail=no-reply@layanan-resmi.go.id
+2026-2026-12-03 13:40:07 [AUDIT] non_pii_ref amount=980555000
+
+2026-12-03 13:40:10 [AUDIT] actor=agent_09 action=close_ticket ref=x
+

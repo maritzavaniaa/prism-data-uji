@@ -1,0 +1,12 @@
+id,nama,nik,telepon,email,kota,status,catatan
+1001,Budi Santoso,3171012509900000,08125551234,budi.santoso.uji@gmail.com,Jakarta,aktif,verifikasi selesai
+1002,Siti Rahayu,3273016508850000,0812-555-6789,siti.rahayu.uji@yahoo.com,Bandung,aktif,
+1003,Ahmad Fauzi,3578011505750000,0813 555 9012,ahmad.fauzi.uji@outlook.com,Surabaya,nonaktif,pindah
+1004,Dewi Lestari,1471014509920000,+628145551234,dewi.lestari.uji@gmail.com,Pekanbaru,aktif,
+1005,Rina Marlina,5171012504880000,628155556789,rina.marlina.uji@icloud.com,Denpasar,aktif,prioritas
+1006,Joko Widodo,3314010101700000,8125553456,joko.widodo.uji@proton.me,Solo,aktif,
+ref_transaksi,a1b2c3d4e5f6789012345678,nominal,1500000,keterangan
+1007,Maya Sari,1271016509930000,0812.555.7890,maya.sari.uji@hotmail.com,Medan,aktif,
+1008,Andi Pratama,7371012509860000,08575552345,andi.pratama.uji@gmail.com,Makassar,nonaktif,duplicate
+1009,Lina Kusuma,1671014509910000,0816-555-4567,lina.kusuma.uji@yahoo.co.id,Palembang,aktif,
+1010,Hendra Gunawan,3276011505800000,0878 555 1122,hendra.gunawan.uji@outlook.co.id,Bogor,aktif,

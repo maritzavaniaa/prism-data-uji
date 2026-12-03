@@ -1,0 +1,17 @@
+# Hasil ekspor simulasi
+export_version=1
+source=local-fixture
+encoding=utf-8
+
+[record]
+name=Gilang Aditya
+identity=3171171818900000
+phone=0813 555 0019
+email=gilang.aditya.uji@proton.me
+status=active
+
+[metadata]
+created_by=test-runner
+mode=local
+retention=temporary
+notes=example-only

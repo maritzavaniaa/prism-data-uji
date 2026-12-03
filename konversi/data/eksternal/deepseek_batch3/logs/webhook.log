@@ -1,0 +1,15 @@
+2026-12-03 13:00:01 INFO  webhook diterima event=order.created
+2026-12-03 13:00:02 INFO  payload order_id=ORD-2026-000999
+2026-12-03 13:00:03 INFO  pelanggan email=nanda.p.uji@gmail.com
+2026-12-03 13:00:04 INFO  pelanggan hp=08125557878
+2026-12-03 13:00:05 INFO  proses selesai
+2026-12-03 13:05:00 INFO  webhook diterima event=pelanggan.created
+2026-12-03 13:05:01 INFO  payload nik=3201400000000000
+2026-12-03 13:05:02 INFO  payload email=mega.w.uji@yahoo.com
+2026-12-03 13:05:03 INFO  payload hp=628135557979
+2026-12-03 13:05:04 INFO  proses selesai
+2026-12-03 13:10:00 INFO  webhook retry event=order.created
+2026-12-03 13:10:01 INFO  attempt=1
+2026-12-03 13:10:02 INFO  request_id=123e4567-e89b-12d3-a456-426614174010
+2026-12-03 13:10:03 INFO  proses selesai
+2026-12-03 13:15:00 INFO  queue kosong

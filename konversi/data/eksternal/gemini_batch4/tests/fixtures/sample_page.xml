@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataUji>
+  <rekaman id="1">
+    <nik>3374011809940000</nik>
+    <hp>8565559900</hp>
+    <email>putra.santoso.uji@gmail.com</email>
+  </rekaman>
+  <pengecoh>
+    <nomorKartu>6011009988776655</nomorKartu>
+    <nominal>500000</nominal>
+    <emailPerusahaan>support@perusahaan-uji.com</emailPerusahaan>
+  </pengecoh>
+</dataUji>
+

@@ -1,0 +1,16 @@
+2026-12-03 07:00:01 INFO  server start port=8080
+2026-12-03 07:00:05 INFO  db connected host=db.internal
+2026-12-03 07:01:11 INFO  req POST /daftar ip=10.0.0.4
+2026-12-03 07:01:11 INFO  payload email=nanda.p.uji@gmail.com hp=08125556161
+2026-12-03 07:02:30 WARN  nik invalid untuk 3201310000000000
+2026-12-03 07:03:12 INFO  pelanggan created id=5001
+2026-12-03 07:05:44 INFO  req GET /pelanggan/5001
+2026-12-03 07:08:00 INFO  heartbeat ok
+2026-12-03 07:10:22 ERROR email bounce ke dewi.lestari.uji@yahoo.com
+2026-12-03 07:10:23 INFO  retry kontak 0813 555 6262
+2026-12-03 07:15:00 INFO  trace 550e8400-e29b-41d4-a716-446655440010 done
+2026-12-03 07:16:41 INFO  job ref=abc123def456
+2026-12-03 07:20:00 INFO  cache hit key=pelanggan:5001
+2026-12-03 07:25:33 INFO  req POST /login ip=10.0.0.9
+2026-12-03 07:25:34 WARN  login gagal untuk mega.w.uji@proton.me
+2026-12-03 07:30:00 INFO  backup selesai file=app_20261203.sql

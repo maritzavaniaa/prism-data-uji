@@ -1,0 +1,142 @@
+{
+  "commit_data": "a5e083ac8185ed19791ec08a0c507e5218a6f5e5",
+  "sha256_mentah": {
+    "chatgpt_batch1.md": "0c6fa05a1cea0237c4f747f6d22e9076ae10d84998881effcc40eccdb2202642",
+    "chatgpt_batch2.md": "dfb8ffef75f794d3c06c9f77a06f9d562f29fee4ba72fa07ee30020c40ca8ee5",
+    "chatgpt_batch4.md": "e556d9058f3fc1280a0461c267541bd3a310f3cade2c876e88992dff869b3f2c",
+    "deepseek_batch1.md": "ac10ca222ed684929aa151ed7b1a9167af2fabd57dc39fdf85bb851c37d2c39c",
+    "deepseek_batch3.md": "ad69e762b7736c92221c75627169acf823e57fcc251dba1d0a42672a5731e2c6",
+    "gemini_batch3.md": "e76a095fd18a03c34016ded461831b1ebe9f91a47f38ee75a3ae7d33412c17a7",
+    "gemini_batch4.md": "337fe8ff08dff48c40de00f1589ebc49b7b69effa145a053d68062eedcd69f5f",
+    "grok_batch2.md": "49f58c18b1cd8b389ac06d8485d648c6ee0f6f0d3be6bfbf40a2dd117fa4bca2"
+  },
+  "dilewati": [
+    "gemini_batch4_fail1.md",
+    "grok_batch4_fail1.md",
+    "grok_batch4_fail2.md"
+  ],
+  "total": {
+    "blok": 169,
+    "blok_rusak": 0,
+    "penanda": 879,
+    "penanda_rusak": 0,
+    "melanggar_keamanan": 0,
+    "konflik_sekunci": 0,
+    "positif": 693,
+    "pengecoh": 183
+  },
+  "batch": {
+    "chatgpt_batch1": {
+      "blok": 22,
+      "blok_rusak": 0,
+      "penanda": 10,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 40,
+      "klaim_pengecoh": 0,
+      "split": "tidak_berlabel",
+      "berkas": 22,
+      "positif": 8,
+      "pengecoh": 2
+    },
+    "chatgpt_batch2": {
+      "blok": 23,
+      "blok_rusak": 0,
+      "penanda": 91,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 40,
+      "klaim_pengecoh": 0,
+      "split": "eksternal",
+      "berkas": 23,
+      "positif": 90,
+      "pengecoh": 1
+    },
+    "chatgpt_batch4": {
+      "blok": 23,
+      "blok_rusak": 0,
+      "penanda": 77,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 40,
+      "klaim_pengecoh": 20,
+      "split": "eksternal",
+      "berkas": 23,
+      "positif": 66,
+      "pengecoh": 11
+    },
+    "deepseek_batch1": {
+      "blok": 23,
+      "blok_rusak": 0,
+      "penanda": 6,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 46,
+      "klaim_pengecoh": 24,
+      "split": "tidak_berlabel",
+      "berkas": 23,
+      "positif": 5,
+      "pengecoh": 1
+    },
+    "deepseek_batch3": {
+      "blok": 18,
+      "blok_rusak": 0,
+      "penanda": 0,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 64,
+      "klaim_pengecoh": 12,
+      "split": "tidak_berlabel",
+      "berkas": 18,
+      "positif": 0,
+      "pengecoh": 0
+    },
+    "gemini_batch3": {
+      "blok": 20,
+      "blok_rusak": 0,
+      "penanda": 121,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 41,
+      "klaim_pengecoh": 21,
+      "split": "eksternal",
+      "berkas": 20,
+      "positif": 68,
+      "pengecoh": 50
+    },
+    "gemini_batch4": {
+      "blok": 20,
+      "blok_rusak": 0,
+      "penanda": 131,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 40,
+      "klaim_pengecoh": 22,
+      "split": "eksternal",
+      "berkas": 20,
+      "positif": 75,
+      "pengecoh": 56
+    },
+    "grok_batch2": {
+      "blok": 20,
+      "blok_rusak": 0,
+      "penanda": 443,
+      "penanda_rusak": 0,
+      "melanggar_keamanan": 0,
+      "konflik_sekunci": 0,
+      "klaim_positif": 120,
+      "klaim_pengecoh": 45,
+      "split": "eksternal",
+      "berkas": 20,
+      "positif": 381,
+      "pengecoh": 62
+    }
+  }
+}

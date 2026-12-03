@@ -1,0 +1,22 @@
+{
+  "application": "portal-internal",
+  "version": "2.4.1",
+  "features": {
+    "new_dashboard": true,
+    "export_csv": true,
+    "beta_search": false
+  },
+  "limits": {
+    "page_size": 50,
+    "max_upload_mb": 20
+  },
+  "contact": {
+    "name": "Mira Lestari",
+    "email": "mira.lestari.uji@icloud.com"
+  },
+  "region": "ap-southeast-1",
+  "maintenance": false,
+  "cache_key": "dashboard-v2",
+  "build": 241,
+  "trace": "8d6f3a21-4c7b-4e90-a125-9f28c7d30011"
+}

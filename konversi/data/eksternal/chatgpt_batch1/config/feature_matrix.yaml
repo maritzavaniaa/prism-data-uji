@@ -1,0 +1,23 @@
+features:
+  search:
+    enabled: true
+    min_query_length: 2
+  export:
+    enabled: true
+    format: csv
+  notifications:
+    enabled: false
+  audit:
+    enabled: true
+users:
+  default_role: viewer
+  max_sessions: 3
+  contact_email: "dian.kusuma.uji@proton.me"
+  contact_phone: "628125551234"
+limits:
+  request_per_minute: 120
+  upload_bytes: 10485760
+  report_days: 30
+metadata:
+  owner: platform
+  revision: 12

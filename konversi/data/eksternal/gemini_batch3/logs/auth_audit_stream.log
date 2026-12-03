@@ -1,0 +1,14 @@
+10:00:01.112 INFO auth.login attempt user_email=sari.dewi.uji@icloud.com ip=10.24.0.19
+10:00:01.450 WARN auth.mfa fallback_sms=62 811 555 7710 reason=totp_drift
+10:00:02.008 INFO kyc.check nik_hash_ref="3372010311880000" status=pending
+
+10:00:05.910 DEBUG token.gen ts_ms=1796282405910123 digest=9f86d081884c7d65
+10:00:07.301 INFO auth.login success user_email=sari.dewi.uji@icloud.com
+
+10:00:12.884 WARN kyc.mismatch raw_input=8817263544001122 expected_prefix=337201
+10:00:15.220 INFO notif.mail to=noreply@perusahaan-contoh.co.id template=kyc_warn
+10:00:18.615 ERROR sms.gateway failed dest=99005551122 err=timeout
+
+10:00:22.001 INFO session.end ref=col_7 duration_ms=1204
+10:00:25.440 INFO audit.flush batch_id=a1b2c3d4e5f67890 records=4
+

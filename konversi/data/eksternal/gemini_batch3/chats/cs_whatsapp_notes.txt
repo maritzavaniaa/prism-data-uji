@@ -1,0 +1,11 @@
+[13:55:00] CS: Halo Kak, ada kendala apa dengan tagihan bulan ini?
+[13:55:18] Pelanggan: tagihannya kok beda ya min
+[13:55:35] CS: Boleh cek pakai NIK dan nomor HP terdaftar kak?
+
+[13:55:50] Pelanggan: nik 5171022304880000, hp 0856.555.3102
+[13:56:10] Pelanggan: email sy aldi.pratama.uji@yahoo.com jg
+[13:56:30] CS: Sebentar ya kak, kami cek mutasi pembayarannya.
+
+[13:56:50] Pelanggan: kode uniknya abcdef0123456789 ya?
+[13:57:05] CS: Bukan kak, itu checksum sesi. Total tagihan 550555000 sudah sesuai.
+

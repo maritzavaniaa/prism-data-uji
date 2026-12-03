@@ -1,0 +1,14 @@
+2026-12-03 08:00:01 ERROR db timeout query=SELECT * FROM pelanggan
+2026-12-03 08:00:02 INFO  retry 1/3
+2026-12-03 08:00:04 INFO  retry 2/3
+2026-12-03 08:00:06 ERROR db timeout ulang
+2026-12-03 08:00:07 WARN  notifikasi ke admin.ops.uji@gmail.com
+2026-12-03 08:00:08 WARN  notifikasi hp 08125556363
+2026-12-03 08:01:00 INFO  db recovered
+2026-12-03 08:05:11 ERROR validasi gagal field=nik value=3201325500000000
+2026-12-03 08:05:12 INFO  user agus.salim.uji@outlook.com mencoba daftar ulang
+2026-12-03 08:05:13 INFO  kontak 628135556464
+2026-12-03 08:10:00 WARN  antrian penuh size=1000
+2026-12-03 08:15:00 INFO  antrian pulih
+2026-12-03 08:20:00 ERROR request_id=9f8e7d6c-5b4a-3210-9876-543210fedcba gagal
+2026-12-03 08:25:00 INFO  eskalasi ke support.tim.uji@yahoo.com

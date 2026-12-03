@@ -1,0 +1,27 @@
+{
+  "suite": "event-import",
+  "version": "1.2",
+  "events": [
+    {
+      "ref": "evt-demo-001",
+      "actor": "Sari Andini",
+      "nik": "3171101111900000",
+      "phone": "+62.812.555.0011",
+      "email": "sari.andini.uji@gmail.com",
+      "action": "created"
+    },
+    {
+      "ref": "evt-demo-002",
+      "actor": "Rafi Maulana",
+      "nik": "",
+      "phone": "",
+      "email": "",
+      "action": "updated"
+    }
+  ],
+  "metadata": {
+    "source": "local-fixture",
+    "encoding": "utf-8",
+    "retention": "temporary"
+  }
+}

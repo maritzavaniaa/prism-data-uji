@@ -1,0 +1,15 @@
+[09:10] CS: Halo, ada yang bisa kami bantu?
+[09:11] User: Saya ingin memperbarui data profil.
+[09:12] CS: Silakan kirim contoh data yang akan diuji.
+[09:13] User: Nama saya Fina Rahmawati.
+[09:14] User: NIK 3171111212900000
+[09:15] User: Nomor HP 0817 555 0012
+[09:16] User: Email fina.rahmawati.uji@yahoo.com
+[09:17] CS: Baik, data simulasi sudah diterima.
+[09:18] User: Terima kasih.
+[09:19] CS: Sama-sama.
+[09:20] User: Saya akan mencoba ekspor.
+[09:21] CS: Silakan lanjutkan.
+[09:22] User: Hasilnya akan saya periksa.
+[09:23] CS: Baik.
+[09:24] User: Selesai.

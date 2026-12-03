@@ -1,0 +1,42 @@
+[
+  {
+    "id": 2001,
+    "nama": "Lukman Hakim",
+    "kontak": {
+      "email": "lukman.h.uji@gmail.com",
+      "hp": "+628125553232"
+    },
+    "nik": "3201190000000000",
+    "aktif": true
+  },
+  {
+    "id": 2002,
+    "nama": "Mega Wati",
+    "kontak": {
+      "email": "mega.w.uji@proton.me",
+      "hp": "0813 555 3333"
+    },
+    "nik": "3201205500000000",
+    "aktif": false
+  },
+  {
+    "id": 2003,
+    "nama": "Nanda Putra",
+    "kontak": {
+      "email": "nanda.p.uji@yahoo.com",
+      "hp": "08125553434"
+    },
+    "nik": "3201211100000000",
+    "aktif": true
+  },
+  {
+    "id": 2004,
+    "nama": "Oscar Pratama",
+    "kontak": {
+      "email": "oscar.p.uji@gmail.com",
+      "hp": "628135553535"
+    },
+    "nik": "3201220000000000",
+    "aktif": true
+  }
+]

@@ -1,0 +1,14 @@
+2026-12-03T09:00:00Z actor=admin action=login ip=10.0.0.4
+2026-12-03T09:01:10Z actor=admin action=view_pelanggan id=5001
+2026-12-03T09:02:20Z actor=admin action=update email=rina.kusuma.uji@gmail.com
+2026-12-03T09:03:30Z actor=admin action=update hp=08125556565
+2026-12-03T09:04:40Z actor=admin action=export file=pelanggan.csv
+2026-12-03T09:05:50Z actor=admin action=logout
+2026-12-03T09:10:00Z actor=system action=cleanup rows=0
+2026-12-03T09:15:00Z actor=admin action=login ip=10.0.0.7
+2026-12-03T09:16:10Z actor=admin action=view_log
+2026-12-03T09:17:20Z actor=admin action=update nik=3201334400000000
+2026-12-03T09:18:30Z actor=admin action=update email=dodi.pratama.uji@icloud.com
+2026-12-03T09:19:40Z actor=admin action=logout
+2026-12-03T09:20:00Z actor=system action=rotate_logs
+2026-12-03T09:25:00Z actor=system action=healthcheck ok

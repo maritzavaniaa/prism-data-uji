@@ -1,0 +1,13 @@
+[13:10:00] router.init worker=w-07
+[13:10:02] msg.in chat_id=99102 text="halo, nik sy 3404071708890000"
+[13:10:03] msg.in chat_id=99102 text="hp 0896.555.7743 ya"
+
+[13:10:05] intent.detected name=update_contact confidence=0.91
+[13:10:06] entity.found type=email val=dewi.lestari.uji@hotmail.com
+
+[13:10:08] decoy.check val=1796293808123987 -> ignored
+[13:10:09] decoy.check val=30105550001 -> ignored
+[13:10:10] decoy.check val=alerts@monitor-contoh.net -> ignored
+
+[13:10:12] router.ack chat_id=99102 ref=data
+

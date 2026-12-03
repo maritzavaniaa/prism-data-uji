@@ -1,0 +1,16 @@
+2026-12-03 20:00:01 INFO  export dimulai oleh admin.ops.uji@gmail.com
+2026-12-03 20:00:02 INFO  total baris 1500
+2026-12-03 20:00:03 INFO  kolom id,nama,email,hp,nik
+2026-12-03 20:00:04 INFO  baris 1 email=rina.kusuma.uji@gmail.com
+2026-12-03 20:00:05 INFO  baris 1 hp=08125559494
+2026-12-03 20:00:06 INFO  baris 1 nik=3201454400000000
+2026-12-03 20:00:07 INFO  baris 2 email=dodi.pratama.uji@yahoo.com
+2026-12-03 20:00:08 INFO  baris 2 hp=628135559595
+2026-12-03 20:00:09 INFO  baris 2 nik=3201460000000000
+2026-12-03 20:00:10 INFO  baris 3 email=maya.sari.uji@icloud.com
+2026-12-03 20:00:11 INFO  baris 3 hp=0813 555 9696
+2026-12-03 20:00:12 INFO  baris 3 nik=3201474400000000
+2026-12-03 20:00:13 INFO  export selesai
+2026-12-03 20:00:14 INFO  file=pelanggan_20261203.csv
+2026-12-03 20:00:15 INFO  ukuran=2.4MB
+2026-12-03 20:00:16 INFO  notifikasi ke support.tim.uji@gmail.com

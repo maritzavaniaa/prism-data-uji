@@ -1,0 +1,12 @@
+Agent: Selamat siang, ada yang bisa saya bantu hari ini?
+Customer: siang kak, saya mau ubah email terdaftar
+Agent: Baik, boleh sebutkan email lama dan email baru yang diinginkan?
+
+Customer: email lama rudi.hartono.uji@gmail.com, mau ganti ke rudi.baru.uji@yahoo.com
+Agent: Untuk keamanan, mohon informasikan nomor HP aktif dan NIK ya.
+
+Customer: hp 8125556677, nik 5171025510910000
+Agent: Terima kasih, sedang kami proses verifikasinya.
+Customer: kode ref chatnya 7766554433221100 kan?
+Agent: Betul, simpan kode tersebut untuk pemantauan tiket.
+

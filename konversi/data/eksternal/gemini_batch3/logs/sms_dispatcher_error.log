@@ -1,0 +1,9 @@
+2026-12-03T13:20:01Z ERROR provider_a send failed to=08115559900 err="carrier rejected"
+2026-12-03T13:20:02Z INFO failover provider=provider_b dest=628225551212
+
+2026-12-03T13:20:04Z DEBUG user_meta nik=(3171012903920000) mail=tari.putri.uji@outlook.com
+2026-12-03T13:20:06Z WARN invalid_number raw=0215553344 type=landline
+
+2026-12-03T13:20:08Z INFO batch_meta id=5544332211009988 total_cost=1200555000
+2026-2026-12-03T13:20:10Z INFO dispatcher idle ref=col_7
+

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "batch": "fixture-v1",
+    "request_id": "8f14e45fceea167a5a36dedd4bea2543",
+    "app_version": "1.0.4"
+  },
+  "users": [
+    {
+      "id": 1,
+      "nik_ktp": "3174030811880000",
+      "phone": "+62 813 555 4410",
+      "email": "bima.saputra.uji@outlook.com"
+    },
+    {
+      "id": 2,
+      "nik_ktp": "3578046109930000",
+      "phone": "0821-555-7730",
+      "email": "nina.kusuma.uji@icloud.com"
+    }
+  ]
+}
+

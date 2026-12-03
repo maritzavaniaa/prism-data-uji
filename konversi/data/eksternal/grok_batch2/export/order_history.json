@@ -1,0 +1,53 @@
+[
+  {
+    "order_id": "ORD-2024-001",
+    "customer": {
+      "name": "Budi Santoso",
+      "nik": "3171032509920000",
+      "phone": "08125556789",
+      "email": "budi.santoso2.uji@gmail.com"
+    },
+    "total": 1250000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-2024-002",
+    "customer": {
+      "name": "Siti Rahayu",
+      "nik": "3273036508870000",
+      "phone": "+628125559012",
+      "email": "siti.rahayu2.uji@yahoo.com"
+    },
+    "total": 890000,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-2024-003",
+    "customer": {
+      "name": "Ahmad Fauzi",
+      "nik": "3578031505770000",
+      "phone": "0813-555-3456",
+      "email": "ahmad.fauzi2.uji@outlook.com"
+    },
+    "total": 2100000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-2024-004",
+    "customer": {
+      "name": "Dewi Lestari",
+      "nik": "1471034509950000",
+      "phone": "628145558901",
+      "email": "dewi.lestari2.uji@gmail.com"
+    },
+    "total": 450000,
+    "status": "cancelled"
+  },
+  {
+    "meta": {
+      "export_id": "EXP2024111500001234",
+      "batch": "BATCH-9876543210123456",
+      "checksum": "e3b0c44298fc1c149afbf4c8996fb924"
+    }
+  }
+]

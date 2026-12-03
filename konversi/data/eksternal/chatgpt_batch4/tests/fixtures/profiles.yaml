@@ -1,0 +1,30 @@
+# Profil sintetis untuk pengujian
+suite: profile_import
+version: "1.0"
+profiles:
+  - ref: demo-201
+    name: Rendra Wijaya
+    identity: 3171091010900000
+    phone: 0816-555-0010
+    email: rendra.wijaya.uji@proton.me
+    state: active
+  - ref: demo-202
+    name: Vina Maharani
+    identity: ""
+    phone: ""
+    email: ""
+    state: draft
+  - ref: demo-203
+    name: Tegar Nugroho
+    identity: ""
+    phone: ""
+    email: ""
+    state: archived
+settings:
+  locale: id
+  encoding: utf-8
+  strict: false
+  allow_empty: true
+notes:
+  - fixture data only
+  - do not use for real accounts

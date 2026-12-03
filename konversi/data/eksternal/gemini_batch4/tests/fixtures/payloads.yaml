@@ -1,0 +1,19 @@
+# Fixture untuk pengujian parser formulir pendaftaran
+
+kasus_1:
+  nama: "Pelanggan Baru"
+  nik: 3404072307900000
+  kontak: 0856.555.3190
+  email: "raka.wijaya.uji@proton.me"
+
+kasus_2:
+  nama: "Perubahan Data"
+  nik: 5171024412870000
+  kontak: "819 555 6024"
+  email: "dewi.lestari.uji@gmail.com"
+
+pengecoh:
+  rekening_bank: "7712009944110022"
+  nominal_rp: 1500000
+  alamat_sistem: "noreply@layanan-uji.org"
+

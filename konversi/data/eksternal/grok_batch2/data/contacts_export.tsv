@@ -1,0 +1,10 @@
+id	nama	no_identitas	no_kontak	alamat_surel	status
+T001	Joko Susilo	3314120101750000	08125553456	joko.susilo5.uji@gmail.com	aktif
+T002	Maya Putri	1271126510020000	0812-555-7890	maya.putri5.uji@yahoo.com	aktif
+T003	Andi Wijaya	7371122509910000	0857 555 9012	andi.wijaya5.uji@outlook.com	nonaktif
+T004	Lina Sari	1671124509960000	+628165551234	lina.sari5.uji@gmail.com	aktif
+T005	Hendra Kusuma	3276121505850000	628785556789	hendra.kusuma5.uji@icloud.com	aktif
+T006	Rina Marlina	5171122504960000	0812.555.3456	rina.marlina8.uji@proton.me	aktif
+T007	Agus Salim	3171132509920000	0813-555-6789	agus.salim6.uji@hotmail.com	aktif
+T008	Fitriani Dewi	3275126508950000	0814 555 0123	fitriani.dewi6.uji@gmail.com	aktif
+decoy_row	f47ac10b58cc4372a5670e02b2c3d479	40123	guru@sekolah.sch.id

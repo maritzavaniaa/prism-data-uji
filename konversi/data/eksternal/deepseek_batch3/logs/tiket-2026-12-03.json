@@ -1,0 +1,26 @@
+[
+  {
+    "tiket": "TCK-2026-0001",
+    "pelanggan": "Rina Kusuma",
+    "email": "rina.kusuma.uji@gmail.com",
+    "hp": "08125557070",
+    "nik": "3201364400000000",
+    "status": "selesai"
+  },
+  {
+    "tiket": "TCK-2026-0002",
+    "pelanggan": "Dodi Pratama",
+    "email": "dodi.pratama.uji@yahoo.com",
+    "hp": "+62 813 555 7171",
+    "nik": "3201370000000000",
+    "status": "terbuka"
+  },
+  {
+    "tiket": "TCK-2026-0003",
+    "pelanggan": "Maya Sari",
+    "email": "maya.sari.uji@icloud.com",
+    "hp": "628125557272",
+    "nik": "3201384400000000",
+    "status": "selesai"
+  }
+]
